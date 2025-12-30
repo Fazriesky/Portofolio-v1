@@ -20,7 +20,6 @@ const Kepala = () => {
         "#tentang",
         "#keahlian",
         "#layanan",
-        "#portofolio",
         "#kontak",
       ];
 
@@ -46,7 +45,7 @@ const Kepala = () => {
     <header className="kepala">
       <nav className="wadah navigasibar">
         <a href="index.html" className="logo__navigasibar">
-          Naufal FIFA
+          Fzriesky
         </a>
         <div
           className={
@@ -105,19 +104,6 @@ const Kepala = () => {
               >
                 <i className="uil uil-briefcase-alt ikon__navigasibar"></i>{" "}
                 Layanan
-              </a>
-            </li>
-            <li className="konten__navigasibar">
-              <a
-                href="#portofolio"
-                onClick={() => setAktifNav("#portofolio")}
-                className={
-                  aktifNav === "#portofolio"
-                    ? "tautan__navigasibar tautan-aktif"
-                    : "tautan__navigasibar"
-                }
-              >
-                <i className="uil uil-scenery ikon__navigasibar"></i> Portofolio
               </a>
             </li>
             <li className="konten__navigasibar">

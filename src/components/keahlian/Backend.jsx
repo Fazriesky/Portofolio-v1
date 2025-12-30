@@ -17,21 +17,7 @@ const Backend = () => {
           <div className="data__keahlian">
             <i className="bx bx-badge-check"></i>
             <div>
-              <h3 className="nama__keahlian">Node JS</h3>
-              <span className="tingkat__keahlian">Menengah</span>
-            </div>
-          </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">Firebase</h3>
-              <span className="tingkat__keahlian">Menengah</span>
-            </div>
-          </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">Next JS</h3>
+              <h3 className="nama__keahlian">Golang</h3>
               <span className="tingkat__keahlian">Menengah</span>
             </div>
           </div>
@@ -48,20 +34,6 @@ const Backend = () => {
             <i className="bx bx-badge-check"></i>
             <div>
               <h3 className="nama__keahlian">SQL</h3>
-              <span className="tingkat__keahlian">Lanjutan</span>
-            </div>
-          </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">MongoDB</h3>
-              <span className="tingkat__keahlian">Pemula</span>
-            </div>
-          </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">Java</h3>
               <span className="tingkat__keahlian">Lanjutan</span>
             </div>
           </div>

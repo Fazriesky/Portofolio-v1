@@ -4,7 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 // LIBRARY SAYA
 import "./tentang.css";
-import gambarTentang from "../../assets/1.jpg";
+import gambarTentang from "../../assets/1.png";
 import Info from "./Info";
 import { Muncul } from "../../utils/AnimasiHalaman";
 
@@ -49,12 +49,7 @@ const Tentang = () => {
         >
           <Info />
           <p className="deskripsi__tentang">
-            Halo, saya Naufal Fadhil Ihsan Fikri Ash Shadiqi, seorang pengembang
-            web dengan pengalaman 1 tahun. Ahli dalam HTML, CSS, JavaScript,
-            Bootstrap, Tailwind, Git, React, SASS, dan Next JS di frontend. Di
-            backend, saya mahir dalam PHP, Node JS, dan Firebase. Juga memiliki
-            pengetahuan dalam MySQL, SQL, MongoDB, dan Java. Siap memberikan
-            dukungan aktif 5/5.
+            Saya Fazrie Riesky Saputra, seorang Backend Developer yang fokus pada pengembangan RESTful API, pengelolaan database, dan keamanan sistem. Berpengalaman menggunakan Laravel dan Golang, serta mengelola database PostgreSQL dan MySQL. Terbiasa bekerja sama dengan tim frontend untuk membangun sistem yang efisien, aman, dan scalable.
           </p>
           <a download="" href="cv.pdf" className="tombol tombol--flex">
             Unduh CV

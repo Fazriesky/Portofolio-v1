@@ -72,41 +72,12 @@ const Kualifikasi = () => {
           >
             <div className="data__kualifikasi">
               <div>
-                <h3 className="judul__kualifikasi"> Mahasiswa-IF</h3>
-                <span className="subjudul__kualifikasi">Unjani</span>
-                <div className="kalender__kualifikasi">
-                  <i className="uil uil-calendar-alt"> 2022 - Sekarang</i>
-                </div>
-              </div>
-              <div>
-                <span className="pengadu__kualifikasi"></span>
-                <span className="garis__kualifikasi"></span>
-              </div>
-            </div>
-
-            <div className="data__kualifikasi">
-              <div></div>
-              <div>
-                <span className="pengadu__kualifikasi"></span>
-                <span className="garis__kualifikasi"></span>
-              </div>
-              <div>
-                <h3 className="judul__kualifikasi">Siswa-RPL</h3>
-                <span className="subjudul__kualifikasi">SMK Mahardhika</span>
+                <h3 className="judul__kualifikasi">Siswa</h3>
+                <span className="subjudul__kualifikasi">SMK</span>
                 <div className="kalender__kualifikasi">
                   <i className="uil uil-calendar-alt"> 2018 - 2021</i>
                 </div>
               </div>
-            </div>
-
-            <div className="data__kualifikasi">
-              <div>
-                <h3 className="judul__kualifikasi">Siswa</h3>
-                <span className="subjudul__kualifikasi">SMPN 3 Batujajar</span>
-                <div className="kalender__kualifikasi">
-                  <i className="uil uil-calendar-alt"> 2015 - 2018</i>
-                </div>
-              </div>
               <div>
                 <span className="pengadu__kualifikasi"></span>
                 <span className="garis__kualifikasi"></span>
@@ -119,12 +90,26 @@ const Kualifikasi = () => {
                 <span className="pengadu__kualifikasi"></span>
                 <span className="garis__kualifikasi"></span>
               </div>
+              <div>
+                <h3 className="judul__kualifikasi">Siswa</h3>
+                <span className="subjudul__kualifikasi">SMPN</span>
+                <div className="kalender__kualifikasi">
+                  <i className="uil uil-calendar-alt"> 2015 - 2018</i>
+                </div>
+              </div>
+            </div>
+
+            <div className="data__kualifikasi">
               <div>
                 <h3 className="judul__kualifikasi">Siswa</h3>
                 <span className="subjudul__kualifikasi">SDN</span>
                 <div className="kalender__kualifikasi">
                   <i className="uil uil-calendar-alt"> 2009 - 2015</i>
                 </div>
+              </div>
+              <div>
+                <span className="pengadu__kualifikasi"></span>
+                <span className="garis__kualifikasi"></span>
               </div>
             </div>
           </div>
@@ -138,30 +123,15 @@ const Kualifikasi = () => {
           >
             <div className="data__kualifikasi">
               <div>
-                <h3 className="judul__kualifikasi">Konten Kreator</h3>
-                <span className="subjudul__kualifikasi">Youtube</span>
-                <div className="kalender__kualifikasi">
-                  <i className="uil uil-calendar-alt"> 2024 - Sekarang</i>
-                </div>
-              </div>
-              <div>
-                <span className="pengadu__kualifikasi"></span>
-                <span className="garis__kualifikasi"></span>
-              </div>
-            </div>
-
-            <div className="data__kualifikasi">
-              <div></div>
-              <div>
-                <span className="pengadu__kualifikasi"></span>
-                <span className="garis__kualifikasi"></span>
-              </div>
-              <div>
-                <h3 className="judul__kualifikasi">Freelance</h3>
-                <span className="subjudul__kualifikasi">Fiver</span>
+                <h3 className="judul__kualifikasi">Magang PKL</h3>
+                <span className="subjudul__kualifikasi">PT Evolusi Teknologi Solusi Evoteks</span>
                 <div className="kalender__kualifikasi">
                   <i className="uil uil-calendar-alt"> 2023 - 2024</i>
                 </div>
+              </div>
+              <div>
+                <span className="pengadu__kualifikasi"></span>
+                <span className="garis__kualifikasi"></span>
               </div>
             </div>
           </div>

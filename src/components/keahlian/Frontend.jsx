@@ -28,20 +28,6 @@ const Frontend = () => {
               <span className="tingkat__keahlian">Lanjutan</span>
             </div>
           </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">TypeScript</h3>
-              <span className="tingkat__keahlian">Menengah</span>
-            </div>
-          </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">Three JS</h3>
-              <span className="tingkat__keahlian">Pemula</span>
-            </div>
-          </div>
         </div>
         <div className="kelompok__keahlian">
           <div className="data__keahlian">
@@ -70,20 +56,6 @@ const Frontend = () => {
             <div>
               <h3 className="nama__keahlian">React</h3>
               <span className="tingkat__keahlian">Lanjutan</span>
-            </div>
-          </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">SASS</h3>
-              <span className="tingkat__keahlian">Lanjutan</span>
-            </div>
-          </div>
-          <div className="data__keahlian">
-            <i className="bx bx-badge-check"></i>
-            <div>
-              <h3 className="nama__keahlian">Next JS</h3>
-              <span className="tingkat__keahlian">Menengah</span>
             </div>
           </div>
         </div>

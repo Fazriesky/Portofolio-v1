@@ -21,19 +21,29 @@ const Kontak = () => {
       try {
         setSedangMengirim(true);
         setTandaMengirim(".");
+        
+        // Log untuk debugging
+        console.log("Mengirim email dengan data:", {
+          nama: formulir.current.nama.value,
+          email: formulir.current.email.value,
+          proyek: formulir.current.proyek.value
+        });
+        
         await emailjs.sendForm(
           "service_5qzuvdq",
           "template_qkktvw9",
           formulir.current,
           "lo0wuhTTHf07Cfhm-"
         );
+        
         toast.success("Pesan berhasil terkirim!", {
-          position: toast.POSITION ? toast.POSITION.TOP_CENTER : "top-center",
+          position: "top-center",
         });
         e.target.reset();
       } catch (error) {
-        toast.error("Oops! Terjadi kesalahan. Mohon coba lagi nanti.", {
-          position: toast.POSITION ? toast.POSITION.TOP_CENTER : "top-center",
+        console.error("Error mengirim email:", error);
+        toast.error(`Oops! Terjadi kesalahan: ${error.text || error.message || 'Mohon coba lagi nanti.'}`, {
+          position: "top-center",
         });
       } finally {
         setSedangMengirim(false);
@@ -61,7 +71,7 @@ const Kontak = () => {
       toast.error(
         "Oops! Terjadi kesalahan. Mohon mengisi semua formulir yang tersedia.",
         {
-          position: toast.POSITION ? toast.POSITION.TOP_CENTER : "top-center",
+          position: "top-center",
         }
       );
     }
@@ -101,9 +111,9 @@ const Kontak = () => {
             <div className="kartu__kontak">
               <i className="bx bx-mail-send ikon__kartu-kontak"></i>
               <h3 className="judul__kartu-kontak">Email</h3>
-              <span className="data__kartu-kontak">fifanaufal10@gmail.com</span>
+              <span className="data__kartu-kontak">fazrierieskys@gmail.com</span>
               <a
-                href="mailto:fifanaufal10@gmail.com"
+                href="mailto:fazrierieskys@gmail?subject=Halo, Saya ingin bertanya tentang proyek anda."
                 className="tombol__kontak"
               >
                 Tuliskan Pesan{" "}
@@ -113,7 +123,7 @@ const Kontak = () => {
             <div className="kartu__kontak">
               <i className="bx bxl-whatsapp ikon__kartu-kontak"></i>
               <h3 className="judul__kartu-kontak">Whatsapp</h3>
-              <span className="data__kartu-kontak">+62 823-1833-4287</span>
+              <span className="data__kartu-kontak">+62 857-7608-0230</span>
               <a
                 href="https://api.whatsapp.com/send?phone=+6282318334287&text=Halo, Saya ingin bertanya tentang proyek anda."
                 className="tombol__kontak"

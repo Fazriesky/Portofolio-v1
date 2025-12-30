@@ -8,11 +8,9 @@ import Tentang from "./components/tentang/Tentang";
 import Keahlian from "./components/keahlian/Keahlian";
 import Layanan from "./components/layanan/Layanan";
 import Kualifikasi from "./components/kualifikasi/Kualifikasi";
-import Testimoni from "./components/testimoni/Testimoni";
 import Kontak from "./components/kontak/Kontak";
 import Kaki from "./components/kaki/Kaki";
 import GulirKeatas from "./components/gulirkeatas/GulirKeatas";
-import Pekerjaan from "./components/pekerjaan/Pekerjaan";
 
 function App() {
   return (
@@ -24,8 +22,6 @@ function App() {
         <Keahlian />
         <Layanan />
         <Kualifikasi />
-        <Pekerjaan />
-        <Testimoni />
         <Kontak />
       </main>
       <Kaki />

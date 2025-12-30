@@ -15,7 +15,7 @@ const Sosial = () => {
       className="sosial__beranda"
     >
       <a
-        href="https://www.instagram.com/fif_ovalle/"
+        href="https://www.instagram.com/_fzreisky/"
         className="sosial__beranda-ikon"
         target="_blank"
         rel="noreferrer"
@@ -23,7 +23,7 @@ const Sosial = () => {
         <i className="uil uil-instagram"></i>
       </a>
       <a
-        href="https://www.linkedin.com/in/naufal-fifa/"
+        href="https://www.linkedin.com/in/fazrierieskys/"
         className="sosial__beranda-ikon"
         target="_blank"
         rel="noreferrer"
@@ -31,20 +31,12 @@ const Sosial = () => {
         <i className="uil uil-linkedin"></i>
       </a>
       <a
-        href="https://github.com/fifovalle"
+        href="https://github.com/Fazriesky"
         className="sosial__beranda-ikon"
         target="_blank"
         rel="noreferrer"
       >
         <i className="uil uil-github"></i>
-      </a>
-      <a
-        href="https://www.youtube.com/@zonadeveloper"
-        className="sosial__beranda-ikon"
-        target="_blank"
-        rel="noreferrer"
-      >
-        <i className="uil uil-youtube"></i>
       </a>
     </motion.div>
   );

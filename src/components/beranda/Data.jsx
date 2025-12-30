@@ -16,7 +16,7 @@ const Data = () => {
       className="data__beranda"
     >
       <h1 className="judul__beranda">
-        Naufal FIFA
+        Fzriesky
         <svg
           width="36"
           height="36"
@@ -76,10 +76,6 @@ const Data = () => {
             2000,
             "Back-End Developer",
             2000,
-            "Mahasiswa",
-            2000,
-            "Konten Kreator",
-            2000,
             "Freelancer",
             2000,
           ]}
@@ -89,9 +85,7 @@ const Data = () => {
         />
       </h3>
       <p className="deskripsi__beranda">
-        Saya Naufal Fadhil Ihsan Fikri Ash Shidqi, seorang mahasiswa yang juga
-        merupakan konten kreator dan pengembang front-end web dengan keahlian
-        dalam mendesain tampilan antarmuka yang menarik dan responsif.
+        Saya Fazrie Riesky Saputra, seorang web developer yang fokus pada pengembangan frontend dan backend. Saya terbiasa membuat aplikasi yang cepat, rapi, dan mudah digunakan, serta melibatkan diri dalam berbagai proyek freelance untuk mengasah kemampuan teknis dan kreativitas.
       </p>
 
       <a href="#kontak" className="tombol tombol--flex">

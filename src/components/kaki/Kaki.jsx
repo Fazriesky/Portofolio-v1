@@ -17,7 +17,7 @@ const Kaki = () => {
           viewport={{ once: false, amount: 0 }}
           className="judul__kaki"
         >
-          Naufal FIFA
+          Fzriesky
         </motion.h1>
         <motion.ul
           variants={Muncul("bawah", 0.3)}
@@ -50,7 +50,7 @@ const Kaki = () => {
           className="sosial__kaki"
         >
           <a
-            href="https://www.instagram.com/fif_ovalle/"
+            href="https://www.instagram.com/_fzreisky/"
             className="tautan__sosial-kaki"
             target="_blank"
             rel="noreferrer"
@@ -58,7 +58,7 @@ const Kaki = () => {
             <i className="bx bxl-instagram"></i>
           </a>
           <a
-            href="https://www.linkedin.com/in/naufal-fifa/"
+            href="https://www.linkedin.com/in/fazrierieskys/"
             className="tautan__sosial-kaki"
             target="_blank"
             rel="noreferrer"
@@ -66,20 +66,12 @@ const Kaki = () => {
             <i className="bx bxl-linkedin"></i>
           </a>
           <a
-            href="https://github.com/fifovalle"
+            href="https://github.com/Fazriesky"
             className="tautan__sosial-kaki"
             target="_blank"
             rel="noreferrer"
           >
             <i className="bx bxl-github"></i>
-          </a>
-          <a
-            href="https://www.youtube.com/@zonadeveloper"
-            className="tautan__sosial-kaki"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <i className="bx bxl-youtube"></i>
           </a>
         </motion.div>
         <motion.span
@@ -89,7 +81,7 @@ const Kaki = () => {
           viewport={{ once: false, amount: 0 }}
           className="kaki__hak-cipta"
         >
-          &#169; Naufal FIFA. Seluruh hak cipta
+          &#169; Fzriesky. Seluruh hak cipta
         </motion.span>
       </div>
     </footer>

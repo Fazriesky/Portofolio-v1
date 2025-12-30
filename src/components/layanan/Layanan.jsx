@@ -63,41 +63,32 @@ const Layanan = () => {
               ></i>
               <h3 className="modal__layanan-judul">Jasa Frontend</h3>
               <p className="modal__layanan-deskripsi">
-                Layanan ini mencakup pembuatan antarmuka pengguna yang menarik
-                dan responsif menggunakan HTML, CSS, dan JavaScript. Anda juga
-                dapat menawarkan integrasi dengan framework seperti Bootstrap
-                atau Tailwind untuk mempercepat proses desain. Selain itu,
-                layanan ini mencakup pembuatan aplikasi web interaktif dan
-                visualisasi 3D menggunakan teknologi seperti React, Next JS,
-                Three JS, dan SASS.
+                Layanan ini mencakup pembuatan antarmuka pengguna yang responsif, rapi, dan mudah digunakan untuk website maupun aplikasi web. Saya fokus pada tampilan yang fungsional dan terintegrasi dengan baik ke sistem backend.
               </p>
 
               <ul className="modal__layanan-daftar jaringan">
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Desain dan pembuatan antarmuka pengguna menggunakan HTML,
-                    CSS, dan JavaScript.
+                    Pembuatan tampilan website menggunakan HTML, CSS, dan JavaScript
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Penggunaan framework seperti Bootstrap atau Tailwind untuk
-                    desain responsif dan menarik.
+                    Desain responsif dengan Tailwind CSS
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Pembuatan aplikasi web interaktif dengan menggunakan React,
-                    Next JS, atau SASS.
+                    Pengembangan antarmuka menggunakan Laravel Blade
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Integrasi animasi dan visualisasi 3D menggunakan Three JS.
+                    Integrasi frontend dengan RESTful API.
                   </p>
                 </li>
               </ul>
@@ -128,98 +119,44 @@ const Layanan = () => {
               ></i>
               <h3 className="modal__layanan-judul"> Jasa Backend</h3>
               <p className="modal__layanan-deskripsi">
-                Layanan ini fokus pada pengembangan backend untuk aplikasi web,
-                termasuk penyusunan basis data menggunakan MySQL, SQL, atau
-                MongoDB. Anda dapat menawarkan integrasi dengan PHP, Node JS,
-                atau Firebase untuk membuat backend yang efisien dan aman.
-                Layanan ini juga mencakup pengaturan keamanan dan otentikasi
-                pengguna menggunakan Firebase Authentication atau JWT.
+                Layanan backend berfokus pada pengembangan sistem yang stabil, aman, dan scalable untuk mendukung kebutuhan aplikasi web. Saya menangani perancangan logika aplikasi, pengelolaan database, serta integrasi API agar sistem berjalan optimal.
               </p>
 
               <ul className="modal__layanan-daftar jaringan">
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Pengembangan backend menggunakan PHP, Node JS, atau
-                    Firebase.
+                    Pengembangan backend menggunakan PHP (Laravel) dan Golang
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Penyusunan basis data dengan MySQL, SQL, atau MongoDB untuk
-                    penyimpanan dan pengelolaan data.
+                    Pembuatan dan integrasi RESTful API
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Implementasi RESTful API untuk komunikasi antara frontend
-                    dan backend.
+                    IPerancangan dan pengelolaan database MySQL dan PostgreSQL
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Pengaturan keamanan dan otentikasi pengguna menggunakan
-                    Firebase Authentication atau JWT.
-                  </p>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div className="konten__layanan">
-          <div>
-            <i className="uil uil-web-section ikon__layanan"></i>
-            <h3 className="judul__layanan">Jasa Aplikasi</h3>
-          </div>
-
-          <span className="tombol__layanan" onClick={() => bukakanModal(3)}>
-            Lihat Selengkapnya{" "}
-            <i className="uil uil-arrow-right ikon__tombol-layanan"></i>
-          </span>
-
-          <div
-            className={
-              modal === 3 ? "modal__layanan modal-aktif" : "modal__layanan"
-            }
-          >
-            <div className="modal__layanan-konten">
-              <i
-                onClick={() => bukakanModal(0)}
-                className="uil uil-times modal__layanan-tutup"
-              ></i>
-              <h3 className="modal__layanan-judul"> Jasa Aplikasi</h3>
-              <p className="modal__layanan-deskripsi">
-                Layanan ini mencakup pembuatan aplikasi berbasis web dengan
-                fitur lanjutan menggunakan Next JS dan integrasi fitur real-time
-                menggunakan Node JS atau Firebase Realtime Database. Anda dapat
-                menawarkan penggunaan TypeScript untuk mengoptimalkan
-                pengembangan dan mencegah kesalahan pada saat kompilasi.
-              </p>
-
-              <ul className="modal__layanan-daftar jaringan">
-                <li className="modal__layanan-daftar-item">
-                  <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
-                  <p className="modal__layanan-info">
-                    Pembuatan aplikasi berbasis web dengan fitur lanjutan
-                    menggunakan Next JS.
+                    Implementasi authentication, authorization, dan middleware
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Integrasi fitur real-time menggunakan Node JS atau Firebase
-                    Realtime Database.
+                    Optimasi query dan struktur database untuk meningkatkan performa
                   </p>
                 </li>
                 <li className="modal__layanan-daftar-item">
                   <i className="uil uil-check-circle modal__layanan-daftar-ikon"></i>
                   <p className="modal__layanan-info">
-                    Penggunaan TypeScript untuk mengoptimalkan pengembangan dan
-                    mencegah kesalahan pada saat kompilasi.
+                    Maintenance, debugging, dan pengembangan fitur backend lanjutan
                   </p>
                 </li>
               </ul>
